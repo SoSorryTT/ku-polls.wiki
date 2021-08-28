@@ -3,4 +3,4 @@ Welcome to the ku-polls wiki!
 ## Content
 
 * [Vision Statement](https://github.com/SoSorryTT/ku-polls/wiki/Vision%20Statement)     
-* [Requirements](../../wiki/Requirements)     
+* [Requirements](https://github.com/SoSorryTT/ku-polls/wiki/Requirements)     
