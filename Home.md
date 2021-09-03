@@ -7,4 +7,4 @@ Welcome to the ku-polls wiki!
 
 ## Plan
 
-* [Iteration 1]()
+* [Iteration 1](https://github.com/SoSorryTT/ku-polls/wiki/Iteration%201)
