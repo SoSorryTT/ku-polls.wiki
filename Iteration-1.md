@@ -11,3 +11,6 @@ Create polls that every users can institute and respond question which the verdi
 
 ## Acceptance Criteria
 
+- All features have been implemented and perform as described above.     
+- All hyperlink not get any error or link to wrong one.
+- Users can answer polls and the result saved to database.    
